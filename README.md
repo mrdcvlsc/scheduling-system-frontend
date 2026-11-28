@@ -6,3 +6,10 @@
 
 Frontend for **SUBJECT SCHEDULING SYSTEM USING GENETIC ALGORITHMS**
 
+# NOTICE:
+
+Project moved to new GitHub repositories (see below):
+
+- https://github.com/mrdcvlsc/TuneTableBackend
+- https://github.com/mrdcvlsc/TuneTableFrontend
+- https://github.com/mrdcvlsc/TuneTableTemporaryData
